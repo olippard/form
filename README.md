@@ -24,7 +24,8 @@ A personal backup is intentionally not included in this repository. Import files
 - Quick weight/rep entry, completed-set checks, rest timer, and session notes.
 - Pull, lower-body, full-body, and custom sessions.
 - Targets based on the latest completed sets, with optional extra-rep targets.
-- Running distance, total time, and pace.
+- Standalone runs, plus optional runs attached to strength workouts; distance, time, and pace.
+- Validated weekly local safety copy with recovery if the primary save is corrupted.
 - Weight, rep, and volume charts; session history and repeat workouts.
 - Pound/kilogram conversion and backup export/restore.
 - Offline app shell and local system fonts, with no third-party scripts or analytics.

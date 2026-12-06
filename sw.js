@@ -1,6 +1,6 @@
 // Each GitHub Pages project keeps its own offline cache.
 const PREFIX='form-shell:'+self.registration.scope+':';
-const CACHE=PREFIX+'2026-12-02-v3';
+const CACHE=PREFIX+'2026-12-06-v5';
 const FILES=['./','./index.html','./style.css','./app.js','./model.js','./icon.svg','./icon-192.png','./icon-512.png','./manifest.webmanifest'];
 const resolve=p=>new URL(p,self.registration.scope).href;
 self.addEventListener('install',event=>{
